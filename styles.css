@@ -5,8 +5,8 @@
   --field-line: #7b8fa3;
   --sky: #e6f1fb;
   --tint: #f3f8fd;
-  --blue: #1a5bbd;
-  --blue-dark: #134792;
+  --blue: #1d4ed8;
+  --blue-dark: #1e3a8a;
   --teal: #0b7065;
   --red: #b3261e;
 
@@ -112,17 +112,10 @@ main:focus { outline: none; }
   gap: 0 24px;
   min-height: var(--header-h);
 }
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 11px;
-  font: 700 1.15rem/1.1 var(--display);
-  color: var(--ink);
-  text-decoration: none;
-}
+.brand { display: inline-flex; align-items: center; }
 /* keeps the bar height when the menu wraps below it */
 .site-header .brand { min-height: calc(var(--header-h) - 1px); }
-.brand-sub { font-weight: 600; color: var(--body); }
+.site-header .brand img { width: min(201px, 55vw); }
 .site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; }
 .site-nav a:not(.btn) {
   padding: 8px 0;
@@ -399,7 +392,6 @@ summary { cursor: pointer; }
 
 @media (max-width: 640px) {
   .header-inner { column-gap: 8px; }
-  .site-header .brand-sub { display: block; }
   .section { padding: 60px 0; }
   .section-head { margin-bottom: 36px; }
   .hero-inner { padding-top: 40px; }
