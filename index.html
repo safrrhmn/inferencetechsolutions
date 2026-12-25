@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inference Tech Solutions — Enterprise Software, Cloud &amp; Reliability Consulting</title>
+  <meta name="description" content="Inference Tech Solutions delivers enterprise engineering consulting across software development, AWS cloud solutions, Kubernetes, Java, Spring Boot, microservices, messaging queues, test automation, and performance testing for government and private sectors.">
+  <meta name="theme-color" content="#0B1523">
+
+  <meta property="og:title" content="Inference Tech Solutions — Enterprise Software &amp; Cloud Consulting">
+  <meta property="og:description" content="Mission-critical engineering in Java, Spring Boot, Microservices, AWS, Kubernetes, Messaging Queues, QA Automation, and Performance Testing for Government &amp; Private Enterprise.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://inferencetechsolutions.com/">
+  <meta property="og:image" content="https://inferencetechsolutions.com/assets/hero-architecture.jpg">
+  <link rel="canonical" href="https://inferencetechsolutions.com/">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Inference Tech Solutions home">
+        <svg class="brand-mark" width="34" height="34" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#0B1523"/>
+          <path d="M16 44L32 14L48 44" stroke="#2563EB" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M23 35H41" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="32" cy="14" r="4" fill="#0D9488"/>
+          <circle cx="16" cy="44" r="4" fill="#F8FAFC"/>
+          <circle cx="48" cy="44" r="4" fill="#F8FAFC"/>
+          <circle cx="32" cy="48" r="3" fill="#2563EB"/>
+          <path d="M16 44L32 48L48 44" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Inference Tech</span>
+          <span class="brand-sub">Solutions</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#technologies">Tech Stack</a>
+        <a href="#sectors">Sectors</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="#process">Process</a>
+        <a href="#contact" class="nav-cta">Request Consultation</a>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-architecture.jpg" alt="" class="hero-bg-img" loading="eager">
+        <div class="hero-overlay"></div>
+        <div class="hero-grid"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-light">
+            <span class="status-dot" aria-hidden="true"></span>
+            Government &amp; Private Sector Engineering Consulting
+          </p>
+          <h1 id="hero-title" class="hero-title">
+            Resilient systems engineered for mission-critical enterprises.
+          </h1>
+          <p class="hero-lead">
+            We partner with public-sector agencies and private enterprises to architect, modernize, and stress-test high-throughput platforms across <strong>AWS</strong>, <strong>Kubernetes</strong>, <strong>Java &amp; Spring Boot</strong>, <strong>microservices</strong>, <strong>messaging queues</strong>, and <strong>performance engineering</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              Schedule Architecture Review
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#capabilities" class="btn btn-ghost-light">Explore Capabilities</a>
+          </div>
+
+          <ul class="hero-tags" aria-label="Core specialties">
+            <li>Java &amp; Spring Boot</li>
+            <li>AWS &amp; Kubernetes</li>
+            <li>Kafka &amp; RabbitMQ</li>
+            <li>QA &amp; Performance Testing</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="hero-metrics-bar">
+        <div class="container metrics-grid">
+          <div class="metric-item">
+            <span class="metric-value">99.99%</span>
+            <span class="metric-label">Target Platform Availability</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">Zero-Downtime</span>
+            <span class="metric-label">Monolith-to-Cloud Migrations</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">50K+ TPS</span>
+            <span class="metric-label">Load &amp; Soak Validation</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">Dual Sector</span>
+            <span class="metric-label">Gov &amp; Private Enterprise Delivery</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust / Value Strip -->
+    <section class="trust-strip" aria-label="Consulting principles">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-mono">01 /</span>
+          <p><strong>Principal-led execution.</strong> Senior architects and hands-on engineers embedded directly with your teams.</p>
+        </div>
+        <div class="trust-item">
+          <span class="trust-mono">02 /</span>
+          <p><strong>Built for regulated scale.</strong> Security, auditability, and resilience designed in from commit one.</p>
+        </div>
+        <div class="trust-item">
+          <span class="trust-mono">03 /</span>
+          <p><strong>Measurable outcomes.</strong> Every engagement ties back to latency, throughput, reliability, and cost SLAs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Capabilities -->
+    <section class="section" id="capabilities" aria-labelledby="capabilities-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Core Capabilities</p>
+          <h2 id="capabilities-title" class="section-title">End-to-end engineering for complex enterprise systems</h2>
+          <p class="section-subtitle">From legacy platform modernization to high-volume cloud-native builds and bottleneck elimination, we deliver production-hardened solutions without vendor lock-in.</p>
+        </div>
+
+        <div class="capabilities-grid">
+          <article class="cap-card reveal">
+            <div class="cap-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
+            </div>
+            <h3>Software Development &amp; Modernization</h3>
+            <p>Full-lifecycle enterprise application engineering and strangler-fig modernization of legacy monoliths into clean, maintainable services.</p>
+            <ul class="cap-list">
+              <li>Java 17/21+, Spring Boot 3, Spring Security &amp; Data</li>
+              <li>Domain-driven design, REST &amp; gRPC API ecosystems</li>
+              <li>Legacy modernization &amp; technical debt remediation</li>
+            </ul>
+            <span class="cap-tag">Java • Spring Boot • APIs</span>
+          </article>
+
+          <article class="cap-card reveal">
+            <div class="cap-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+            </div>
+            <h3>Cloud Architecture &amp; AWS Solutions</h3>
+            <p>Well-architected multi-account AWS environments engineered for high availability, security governance, and predictable FinOps spend.</p>
+            <ul class="cap-list">
+              <li>AWS Landing Zones, VPC design, IAM &amp; KMS security</li>
+              <li>EKS, ECS, Lambda, RDS/Aurora, DynamoDB &amp; S3</li>
+              <li>Terraform / CloudFormation Infrastructure as Code</li>
+            </ul>
+            <span class="cap-tag">AWS • Terraform • FinOps</span>
+          </article>
+
+          <article class="cap-card reveal">
+            <div class="cap-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 22 7 22 17 12 22 2 17 2 7 12 2"/><polyline points="2 7 12 12 22 7"/><line x1="12" y1="22" x2="12" y2="12"/></svg>
+            </div>
+            <h3>Kubernetes &amp; Container Platforms</h3>
+            <p>Production-grade container orchestration built for elastic scaling, GitOps deployments, and multi-tenant isolation across cloud and on-prem.</p>
+            <ul class="cap-list">
+              <li>Amazon EKS &amp; enterprise Kubernetes hardening</li>
+              <li>Helm charts, ArgoCD GitOps &amp; progressive rollouts</li>
+              <li>HPA/Karpenter autoscaling, Istio &amp; network policies</li>
+            </ul>
+            <span class="cap-tag">Kubernetes • Helm • ArgoCD</span>
+          </article>
+
+          <article class="cap-card reveal">
+            <div class="cap-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="3"/><circle cx="19" cy="5" r="3"/><circle cx="19" cy="19" r="3"/><line x1="8" y1="10.5" x2="16" y2="6.5"/><line x1="8" y1="13.5" x2="16" y2="17.5"/></svg>
+            </div>
+            <h3>Microservices &amp; Messaging Queues</h3>
+            <p>Decoupled, fault-tolerant distributed architectures designed for eventual consistency, guaranteed delivery, and peak-burst absorption.</p>
+            <ul class="cap-list">
+              <li>Apache Kafka, RabbitMQ, ActiveMQ, Amazon SQS/SNS &amp; IBM MQ</li>
+              <li>Saga, Transactional Outbox, DLQ &amp; idempotent consumers</li>
+              <li>Circuit breakers, rate limiting &amp; distributed tracing</li>
+            </ul>
+            <span class="cap-tag">Microservices • Kafka • SQS</span>
+          </article>
+
+          <article class="cap-card reveal">
+            <div class="cap-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>QA Strategy &amp; Test Automation</h3>
+            <p>Shift-left quality engineering embedded directly into CI/CD pipelines to prevent regressions and accelerate compliant enterprise releases.</p>
+            <ul class="cap-list">
+              <li>API, integration &amp; contract testing (REST Assured, Pact)</li>
+              <li>End-to-end UI automation (Playwright, Selenium, Cypress)</li>
+              <li>Automated CI/CD quality gates &amp; security scanning</li>
+            </ul>
+            <span class="cap-tag">Playwright • REST Assured • CI/CD</span>
+          </article>
+
+          <article class="cap-card reveal">
+            <div class="cap-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <h3>Performance &amp; Reliability Testing</h3>
+            <p>Scientific load validation, bottleneck diagnosis, and JVM/database tuning so your platforms stay fast under real-world traffic spikes.</p>
+            <ul class="cap-list">
+              <li>Load, stress, soak &amp; spike testing (JMeter, Gatling, k6)</li>
+              <li>JVM heap/GC profiling, SQL tuning &amp; cache optimization</li>
+              <li>OpenTelemetry, Prometheus, Grafana &amp; chaos exercises</li>
+            </ul>
+            <span class="cap-tag">JMeter • Gatling • k6 • SRE</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Reference Architecture Blueprint -->
+    <section class="section section-dark" id="architecture" aria-labelledby="arch-title">
+      <div class="container">
+        <div class="section-header section-header-light">
+          <p class="eyebrow eyebrow-light">Interactive Blueprint</p>
+          <h2 id="arch-title" class="section-title">How we architect enterprise platforms</h2>
+          <p class="section-subtitle">Select any layer in our reference stack to inspect engineering patterns, technologies, bottlenecks eliminated, and consulting deliverables.</p>
+        </div>
+
+        <div class="arch-layout">
+          <div class="arch-diagram" role="tablist" aria-label="Enterprise architecture layers">
+            <button class="arch-layer is-active" type="button" role="tab" aria-selected="true" aria-controls="arch-panel" data-layer="edge">
+              <span class="layer-index">L1</span>
+              <span class="layer-body">
+                <span class="layer-title">Edge, API Gateway &amp; Zero-Trust Security</span>
+                <span class="layer-meta">WAF • ALB • API Gateway • OAuth2 / OIDC • mTLS</span>
+              </span>
+              <span class="layer-arrow" aria-hidden="true">→</span>
+            </button>
+
+            <div class="arch-connector" aria-hidden="true"><span></span></div>
+
+            <button class="arch-layer" type="button" role="tab" aria-selected="false" aria-controls="arch-panel" data-layer="services">
+              <span class="layer-index">L2</span>
+              <span class="layer-body">
+                <span class="layer-title">Java &amp; Spring Boot Microservices</span>
+                <span class="layer-meta">Java 21 • Spring Boot 3 • REST / gRPC • Resilience4j</span>
+              </span>
+              <span class="layer-arrow" aria-hidden="true">→</span>
+            </button>
+
+            <div class="arch-connector" aria-hidden="true"><span></span></div>
+
+            <button class="arch-layer" type="button" role="tab" aria-selected="false" aria-controls="arch-panel" data-layer="messaging">
+              <span class="layer-index">L3</span>
+              <span class="layer-body">
+                <span class="layer-title">Messaging Queues &amp; Event Streaming</span>
+                <span class="layer-meta">Apache Kafka • RabbitMQ • Amazon SQS/SNS • Outbox &amp; DLQ</span>
+              </span>
+              <span class="layer-arrow" aria-hidden="true">→</span>
+            </button>
+
+            <div class="arch-connector" aria-hidden="true"><span></span></div>
+
+            <button class="arch-layer" type="button" role="tab" aria-selected="false" aria-controls="arch-panel" data-layer="cloud">
+              <span class="layer-index">L4</span>
+              <span class="layer-body">
+                <span class="layer-title">AWS Cloud &amp; Kubernetes Orchestration</span>
+                <span class="layer-meta">Amazon EKS • Terraform • ArgoCD • Multi-AZ Aurora / RDS</span>
+              </span>
+              <span class="layer-arrow" aria-hidden="true">→</span>
+            </button>
+
+            <div class="arch-connector" aria-hidden="true"><span></span></div>
+
+            <button class="arch-layer" type="button" role="tab" aria-selected="false" aria-controls="arch-panel" data-layer="quality">
+              <span class="layer-index">L5</span>
+              <span class="layer-body">
+                <span class="layer-title">QA Automation, Performance &amp; Observability</span>
+                <span class="layer-meta">JMeter • k6 • Gatling • Playwright • OpenTelemetry • Grafana</span>
+              </span>
+              <span class="layer-arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <aside class="arch-detail" id="arch-panel" role="tabpanel" aria-live="polite">
+            <div class="arch-detail-head">
+              <span class="arch-badge" id="arch-badge">Layer 01 • Edge &amp; Security</span>
+              <h3 id="arch-heading">Edge, API Gateway &amp; Zero-Trust Security</h3>
+            </div>
+            <p class="arch-desc" id="arch-desc">
+              Every request enters through hardened traffic controls enforcing rate limiting, token validation, TLS termination, and least-privilege routing before reaching internal services.
+            </p>
+
+            <div class="arch-columns">
+              <div>
+                <h4 class="arch-subhead">Key Patterns</h4>
+                <ul class="arch-bullets" id="arch-patterns">
+                  <li>Centralized OAuth2 / OIDC identity federation</li>
+                  <li>WAF threat rules, throttling &amp; DDoS shielding</li>
+                  <li>Mutual TLS (mTLS) for service-to-service trust</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="arch-subhead">Typical Deliverables</h4>
+                <ul class="arch-bullets" id="arch-deliverables">
+                  <li>Hardened API gateway &amp; OpenAPI contracts</li>
+                  <li>Automated certificate &amp; secrets rotation</li>
+                  <li>Audit-ready access &amp; request logging</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="arch-sla-box">
+              <span class="arch-sla-label">Engineering Focus</span>
+              <span class="arch-sla-value" id="arch-focus">Low-overhead edge latency (&lt; 15ms overhead) &amp; zero-trust posture</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Technology Matrix -->
+    <section class="section section-alt" id="technologies" aria-labelledby="tech-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Technology Expertise</p>
+          <h2 id="tech-title" class="section-title">Battle-tested enterprise stack</h2>
+          <p class="section-subtitle">Filter by domain to review the languages, platforms, brokers, and testing toolchains our consultants deploy in production.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter technologies by category">
+          <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true">All Domains</button>
+          <button class="filter-pill" type="button" data-filter="backend" aria-pressed="false">Backend &amp; Microservices</button>
+          <button class="filter-pill" type="button" data-filter="cloud" aria-pressed="false">Cloud &amp; Kubernetes</button>
+          <button class="filter-pill" type="button" data-filter="messaging" aria-pressed="false">Messaging Queues</button>
+          <button class="filter-pill" type="button" data-filter="testing" aria-pressed="false">Testing &amp; Performance</button>
+          <button class="filter-pill" type="button" data-filter="devops" aria-pressed="false">DevSecOps &amp; Observability</button>
+        </div>
+
+        <div class="tech-grid" id="tech-grid">
+          <!-- Backend -->
+          <div class="tech-card" data-category="backend">
+            <span class="tech-cat">Backend</span>
+            <h4>Java (11 / 17 / 21+)</h4>
+            <p>Virtual threads, JVM tuning, enterprise concurrency &amp; legacy upgrades.</p>
+          </div>
+          <div class="tech-card" data-category="backend">
+            <span class="tech-cat">Backend</span>
+            <h4>Spring Boot &amp; Spring Cloud</h4>
+            <p>Production microservices, Security, Data JPA, Batch, WebFlux &amp; Gateway.</p>
+          </div>
+          <div class="tech-card" data-category="backend">
+            <span class="tech-cat">Backend</span>
+            <h4>REST, gRPC &amp; GraphQL APIs</h4>
+            <p>Contract-first schemas, versioning, pagination &amp; resilient retries.</p>
+          </div>
+          <div class="tech-card" data-category="backend">
+            <span class="tech-cat">Backend</span>
+            <h4>PostgreSQL, Oracle &amp; Aurora</h4>
+            <p>Schema modernization, indexing, partitioning &amp; query tuning.</p>
+          </div>
+
+          <!-- Cloud & Kubernetes -->
+          <div class="tech-card" data-category="cloud">
+            <span class="tech-cat">Cloud</span>
+            <h4>Amazon Web Services (AWS)</h4>
+            <p>VPC, IAM, KMS, EC2, ECS, Lambda, S3, RDS, DynamoDB, MSK &amp; GovCloud-ready designs.</p>
+          </div>
+          <div class="tech-card" data-category="cloud">
+            <span class="tech-cat">Kubernetes</span>
+            <h4>Kubernetes &amp; Amazon EKS</h4>
+            <p>Cluster architecture, RBAC, Karpenter, HPA, PDB &amp; multi-AZ failover.</p>
+          </div>
+          <div class="tech-card" data-category="cloud">
+            <span class="tech-cat">Kubernetes</span>
+            <h4>Helm, ArgoCD &amp; Istio</h4>
+            <p>Declarative GitOps delivery, canary releases &amp; service mesh mTLS.</p>
+          </div>
+          <div class="tech-card" data-category="cloud">
+            <span class="tech-cat">Cloud</span>
+            <h4>Docker &amp; Multi-Cloud</h4>
+            <p>Minimal hardened images, container security &amp; hybrid portability.</p>
+          </div>
+
+          <!-- Messaging Queues -->
+          <div class="tech-card" data-category="messaging">
+            <span class="tech-cat">Messaging</span>
+            <h4>Apache Kafka &amp; AWS MSK</h4>
+            <p>High-throughput partitioning, consumer groups, Schema Registry &amp; Kafka Connect.</p>
+          </div>
+          <div class="tech-card" data-category="messaging">
+            <span class="tech-cat">Messaging</span>
+            <h4>RabbitMQ &amp; ActiveMQ</h4>
+            <p>Work queues, topic exchanges, dead-letter routing &amp; clustered HA.</p>
+          </div>
+          <div class="tech-card" data-category="messaging">
+            <span class="tech-cat">Messaging</span>
+            <h4>Amazon SQS, SNS &amp; EventBridge</h4>
+            <p>Serverless fan-out, FIFO ordering, retry backoff &amp; event choreography.</p>
+          </div>
+          <div class="tech-card" data-category="messaging">
+            <span class="tech-cat">Messaging</span>
+            <h4>IBM MQ &amp; Enterprise Bridges</h4>
+            <p>Mainframe/legacy integration &amp; phased migration to cloud streaming.</p>
+          </div>
+
+          <!-- Testing & Performance -->
+          <div class="tech-card" data-category="testing">
+            <span class="tech-cat">Performance</span>
+            <h4>Apache JMeter &amp; Gatling</h4>
+            <p>Distributed load, stress, spike &amp; multi-day soak suites with SLA assertions.</p>
+          </div>
+          <div class="tech-card" data-category="testing">
+            <span class="tech-cat">Performance</span>
+            <h4>Grafana k6 &amp; Locust</h4>
+            <p>Code-driven performance testing integrated directly into CI/CD pull requests.</p>
+          </div>
+          <div class="tech-card" data-category="testing">
+            <span class="tech-cat">QA Automation</span>
+            <h4>Playwright, Selenium &amp; Cypress</h4>
+            <p>Cross-browser regression frameworks with deterministic test data seeding.</p>
+          </div>
+          <div class="tech-card" data-category="testing">
+            <span class="tech-cat">QA Automation</span>
+            <h4>JUnit, REST Assured &amp; Pact</h4>
+            <p>Unit, Testcontainers integration, API &amp; consumer-driven contract testing.</p>
+          </div>
+
+          <!-- DevSecOps & Observability -->
+          <div class="tech-card" data-category="devops">
+            <span class="tech-cat">IaC</span>
+            <h4>Terraform &amp; CloudFormation</h4>
+            <p>Repeatable multi-environment modules with drift detection &amp; policy checks.</p>
+          </div>
+          <div class="tech-card" data-category="devops">
+            <span class="tech-cat">CI/CD</span>
+            <h4>GitHub Actions, Jenkins &amp; GitLab CI</h4>
+            <p>Automated builds, SAST/DAST gates, artifact signing &amp; zero-downtime deploys.</p>
+          </div>
+          <div class="tech-card" data-category="devops">
+            <span class="tech-cat">Observability</span>
+            <h4>OpenTelemetry, Prometheus &amp; Grafana</h4>
+            <p>Unified logs, metrics, distributed traces &amp; Golden Signals dashboards.</p>
+          </div>
+          <div class="tech-card" data-category="devops">
+            <span class="tech-cat">Observability</span>
+            <h4>Datadog, Dynatrace &amp; CloudWatch</h4>
+            <p>Real-time APM profiling, SLO burn alerts &amp; incident runbook automation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Government & Private Sectors -->
+    <section class="section" id="sectors" aria-labelledby="sectors-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Industries &amp; Sectors</p>
+          <h2 id="sectors-title" class="section-title">Purpose-built for government &amp; private sectors</h2>
+          <p class="section-subtitle">Different regulatory mandates demand different operating models. We adapt architecture, documentation, and delivery cadence to match your governance environment.</p>
+        </div>
+
+        <div class="sector-layout">
+          <div class="sector-visual reveal">
+            <img src="assets/engineering-lab.jpg" alt="Minimalist enterprise engineering architecture consultation room" class="sector-img" loading="lazy">
+            <div class="sector-visual-caption">
+              <span class="caption-mono">OPERATING STANDARD</span>
+              <p>Security-first architecture reviews, traceable engineering artifacts, and structured knowledge transfer to your internal staff.</p>
+            </div>
+          </div>
+
+          <div class="sector-panels">
+            <div class="sector-tabs" role="tablist" aria-label="Select sector focus">
+              <button class="sector-tab is-active" type="button" role="tab" aria-selected="true" data-sector="all">Both Sectors</button>
+              <button class="sector-tab" type="button" role="tab" aria-selected="false" data-sector="gov">Government &amp; Public</button>
+              <button class="sector-tab" type="button" role="tab" aria-selected="false" data-sector="private">Private Enterprise</button>
+            </div>
+
+            <div class="sector-cards" id="sector-cards">
+              <article class="sector-card" data-sector-card="gov">
+                <div class="sector-card-header">
+                  <span class="sector-pill sector-pill-gov">Public Sector</span>
+                  <h3>Government &amp; Regulated Agencies</h3>
+                </div>
+                <p>Supporting federal, state, and municipal teams with dependable legacy modernization, citizen-facing scalability, and audit-ready cloud engineering.</p>
+                <ul class="sector-list">
+                  <li>Architectures aligned with NIST 800-53 &amp; zero-trust principles</li>
+                  <li>FedRAMP-ready &amp; AWS GovCloud deployment patterns</li>
+                  <li>Section 508 accessibility &amp; ATO documentation support</li>
+                  <li>Milestone-driven delivery, strict data sovereignty &amp; audit trails</li>
+                </ul>
+                <p class="sector-domains"><strong>Focus areas:</strong> Benefits systems, public health, permitting &amp; licensing, civic data pipelines, grant management.</p>
+              </article>
+
+              <article class="sector-card" data-sector-card="private">
+                <div class="sector-card-header">
+                  <span class="sector-pill sector-pill-private">Commercial</span>
+                  <h3>Private Sector &amp; High-Growth Enterprise</h3>
+                </div>
+                <p>Accelerating release velocity, eliminating performance bottlenecks, and lowering cloud infrastructure spend for revenue-critical commercial platforms.</p>
+                <ul class="sector-list">
+                  <li>Peak-season traffic readiness &amp; multi-region failover</li>
+                  <li>Event-driven modernization for real-time transactions</li>
+                  <li>Cloud FinOps rightsizing, auto-scaling &amp; egress optimization</li>
+                  <li>Embedded QA &amp; SRE practices to speed safe deployments</li>
+                </ul>
+                <p class="sector-domains"><strong>Focus areas:</strong> Financial services &amp; FinTech, healthcare, logistics &amp; supply chain, telecom, retail &amp; e-commerce.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Representative Case Studies -->
+    <section class="section section-alt" id="case-studies" aria-labelledby="cases-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Representative Engagements</p>
+          <h2 id="cases-title" class="section-title">Architecture problems solved in production</h2>
+          <p class="section-subtitle">Illustrative engagement blueprints reflecting the complexity, scale, and engineering rigor our team delivers across public and private sectors.</p>
+        </div>
+
+        <div class="cases-grid">
+          <article class="case-card reveal">
+            <div class="case-meta">
+              <span class="case-sector case-sector-gov">Government • State Agency</span>
+              <span class="case-domain">Modernization</span>
+            </div>
+            <h3>Benefits Processing Platform Modernization</h3>
+            <p class="case-summary">Refactored a brittle legacy Java monolith into Spring Boot microservices deployed on Amazon EKS with asynchronous Kafka workflows to handle open-enrollment surges.</p>
+            <dl class="case-metrics">
+              <div>
+                <dt>Throughput</dt>
+                <dd>4× peak capacity</dd>
+              </div>
+              <div>
+                <dt>Cutover</dt>
+                <dd>Zero downtime</dd>
+              </div>
+            </dl>
+            <button class="case-btn" type="button" data-case="benefits">View Architecture Summary →</button>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-meta">
+              <span class="case-sector case-sector-private">Private • Financial Services</span>
+              <span class="case-domain">Messaging &amp; Latency</span>
+            </div>
+            <h3>Event-Driven Payment Queue Resilience</h3>
+            <p class="case-summary">Redesigned synchronous settlement bottlenecks into idempotent RabbitMQ and Kafka pipelines featuring transactional outbox delivery, automated DLQ replay, and backpressure controls.</p>
+            <dl class="case-metrics">
+              <div>
+                <dt>p99 Latency</dt>
+                <dd>820ms → 110ms</dd>
+              </div>
+              <div>
+                <dt>Soak Test</dt>
+                <dd>50k TPS validated</dd>
+              </div>
+            </dl>
+            <button class="case-btn" type="button" data-case="payments">View Architecture Summary →</button>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-meta">
+              <span class="case-sector case-sector-private">Private • Logistics &amp; Retail</span>
+              <span class="case-domain">Performance &amp; FinOps</span>
+            </div>
+            <h3>Peak Load Readiness &amp; EKS Optimization</h3>
+            <p class="case-summary">Executed distributed k6 and JMeter stress tests against production-like Kubernetes clusters, resolved JVM GC pauses and N+1 queries, and tuned Karpenter autoscaling.</p>
+            <dl class="case-metrics">
+              <div>
+                <dt>Cloud Spend</dt>
+                <dd>−38% compute cost</dd>
+              </div>
+              <div>
+                <dt>Test Gates</dt>
+                <dd>Automated in CI/CD</dd>
+              </div>
+            </dl>
+            <button class="case-btn" type="button" data-case="logistics">View Architecture Summary →</button>
+          </article>
+        </div>
+
+        <p class="cases-note">Note: Scenarios above are representative anonymized engagement summaries illustrating typical technical scope, methods, and outcome targets.</p>
+      </div>
+    </section>
+
+    <!-- Engagement Process -->
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">How We Work</p>
+          <h2 id="process-title" class="section-title">Structured delivery built for accountability</h2>
+          <p class="section-subtitle">Clear milestones, transparent architecture decisions, and zero dependency lock-in from initial discovery through production handoff.</p>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step reveal">
+            <span class="step-num">01</span>
+            <h3>Assess &amp; Audit</h3>
+            <p>Rapid deep-dive into architecture, codebase health, cloud posture, queue behavior, security gaps, and performance baselines.</p>
+            <span class="step-out">Output: Risk &amp; Bottleneck Report</span>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num">02</span>
+            <h3>Architect &amp; Blueprint</h3>
+            <p>Design pragmatic target architectures, ADRs, capacity models, Terraform layouts, and phased migration roadmaps aligned to SLAs.</p>
+            <span class="step-out">Output: Target Architecture &amp; Roadmap</span>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num">03</span>
+            <h3>Engineer &amp; Validate</h3>
+            <p>Hands-on implementation of services, pipelines, Kubernetes configs, automated test suites, and load/stress validation gates.</p>
+            <span class="step-out">Output: Production Code &amp; SLA Proof</span>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num">04</span>
+            <h3>Transfer &amp; Scale</h3>
+            <p>Runbooks, observability dashboards, pairing sessions, and operational training so your internal teams own the platform confidently.</p>
+            <span class="step-out">Output: Runbooks &amp; Enabled Team</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact / Consultation Section -->
+    <section class="section section-dark contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <p class="eyebrow eyebrow-light">Start a Conversation</p>
+          <h2 id="contact-title" class="section-title">Solve your toughest enterprise engineering challenges</h2>
+          <p class="contact-lead">
+            Whether you are planning a government modernization initiative, untangling a distributed microservices bottleneck, preparing for peak load, or standing up hardened AWS EKS infrastructure, our architects are ready to help.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <div class="contact-email-row">
+                <a href="mailto:inferencetechsolutionsllc@gmail.com" id="contact-email-link" class="contact-value">inferencetechsolutionsllc@gmail.com</a>
+                <button type="button" class="copy-btn" id="copy-email-btn" aria-label="Copy email address">Copy</button>
+              </div>
+            </div>
+            <div class="contact-item" id="contact-phone-row" hidden>
+              <span class="contact-label">Phone</span>
+              <a href="" id="contact-phone-link" class="contact-value"></a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Delivery Model</span>
+              <span class="contact-value" id="contact-location">United States • Remote &amp; On-Site Delivery</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Typical Engagements</span>
+              <span class="contact-value">Architecture Reviews • Embedded Engineering • Performance Audits • Modernization</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <h3 class="form-title">Request a Technical Consultation</h3>
+          <p class="form-subtitle">Share a brief overview of your environment or challenge.</p>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="fullName">Full Name <span class="req">*</span></label>
+              <input id="fullName" name="fullName" type="text" required autocomplete="name" placeholder="Jordan Taylor">
+            </div>
+            <div class="field">
+              <label for="workEmail">Work Email <span class="req">*</span></label>
+              <input id="workEmail" name="workEmail" type="email" required autocomplete="email" placeholder="jordan@organization.com">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="organization">Organization / Agency</label>
+              <input id="organization" name="organization" type="text" autocomplete="organization" placeholder="Agency or Company Name">
+            </div>
+            <div class="field">
+              <label for="sector">Sector <span class="req">*</span></label>
+              <select id="sector" name="sector" required>
+                <option value="">Select sector...</option>
+                <option value="Government / Public Sector">Government / Public Sector</option>
+                <option value="Private Enterprise">Private Enterprise</option>
+                <option value="Non-Profit / Education">Non-Profit / Education</option>
+                <option value="Prime Contractor / Partner">Prime Contractor / Partner</option>
+              </select>
+            </div>
+          </div>
+
+          <fieldset class="field-group">
+            <legend>Areas of Interest</legend>
+            <div class="checkbox-grid">
+              <label class="check-item"><input type="checkbox" name="focus" value="Software Dev / Java & Spring Boot"> Java / Spring Boot</label>
+              <label class="check-item"><input type="checkbox" name="focus" value="AWS & Cloud Architecture"> AWS &amp; Cloud</label>
+              <label class="check-item"><input type="checkbox" name="focus" value="Kubernetes / EKS"> Kubernetes / EKS</label>
+              <label class="check-item"><input type="checkbox" name="focus" value="Microservices & Messaging Queues"> Microservices &amp; Queues</label>
+              <label class="check-item"><input type="checkbox" name="focus" value="QA & Test Automation"> QA Automation</label>
+              <label class="check-item"><input type="checkbox" name="focus" value="Performance Testing & SRE"> Performance Testing</label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="message">Project Overview or Challenge <span class="req">*</span></label>
+            <textarea id="message" name="message" rows="4" required placeholder="Tell us about your current stack, timeline, target SLAs, or modernization goals..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="submit-btn">Send Inquiry</button>
+
+          <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand brand-footer">
+          <svg class="brand-mark" width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#132238"/>
+            <path d="M16 44L32 14L48 44" stroke="#3B82F6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M23 35H41" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="32" cy="14" r="4" fill="#14B8A6"/>
+            <circle cx="16" cy="44" r="4" fill="#F8FAFC"/>
+            <circle cx="48" cy="44" r="4" fill="#F8FAFC"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">Inference Tech</span>
+            <span class="brand-sub">Solutions</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          Enterprise software engineering, AWS cloud, Kubernetes, distributed microservices, and performance testing consulting for government and private-sector organizations.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Capabilities</h4>
+        <ul>
+          <li><a href="#capabilities">Java &amp; Spring Boot</a></li>
+          <li><a href="#capabilities">AWS Cloud Solutions</a></li>
+          <li><a href="#capabilities">Kubernetes &amp; GitOps</a></li>
+          <li><a href="#capabilities">Microservices &amp; Queues</a></li>
+          <li><a href="#capabilities">QA &amp; Performance Testing</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#architecture">Reference Architecture</a></li>
+          <li><a href="#technologies">Technology Stack</a></li>
+          <li><a href="#sectors">Government &amp; Private</a></li>
+          <li><a href="#case-studies">Case Studies</a></li>
+          <li><a href="#process">Delivery Process</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="mailto:inferencetechsolutionsllc@gmail.com" id="footer-email-link">inferencetechsolutionsllc@gmail.com</a></li>
+          <li><a href="#contact">Schedule Architecture Review</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> Inference Tech Solutions. All rights reserved.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" id="modal-close" aria-label="Close modal">&times;</button>
+      <span class="case-sector" id="modal-sector"></span>
+      <h3 id="modal-title" class="modal-title"></h3>
+      <p id="modal-summary" class="modal-summary"></p>
+
+      <div class="modal-sections">
+        <div>
+          <h4>Challenge</h4>
+          <p id="modal-challenge"></p>
+        </div>
+        <div>
+          <h4>Engineering Solution</h4>
+          <ul id="modal-solution"></ul>
+        </div>
+        <div>
+          <h4>Stack &amp; Outcomes</h4>
+          <p id="modal-stack" class="modal-stack"></p>
+          <ul id="modal-outcomes" class="modal-outcomes"></ul>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <a href="#contact" class="btn btn-primary" id="modal-cta">Discuss a Similar Engagement</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="site-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
