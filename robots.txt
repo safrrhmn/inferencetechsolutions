@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://inferencetechsolutions.com/sitemap.xml
+Sitemap: https://inferencetech.ai/sitemap.xml

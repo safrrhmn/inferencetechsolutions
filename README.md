@@ -1,31 +1,31 @@
 # Inference Tech Solutions — Website
 
-A zero-build, responsive, accessible static website for **Inference Tech Solutions**, an enterprise software engineering, cloud architecture, and reliability consulting firm serving government/public sector agencies and private-sector enterprises.
+Static website for **Inference Tech Solutions**, a software, cloud and reliability consulting firm for government agencies and private companies. Plain HTML, CSS and JavaScript with no build step.
 
-## What's Inside
+## Files
 
-- `index.html` — Semantic HTML5 landing page with Hero, Capabilities, Interactive Reference Architecture Blueprint, Filterable Technology Matrix, Government & Private Sector Profiles, Representative Case Studies, Delivery Process, and Consultation Inquiry form.
-- `styles.css` — Bespoke design system using CSS custom properties, responsive CSS Grid/Flexbox layouts, crisp typography (`Plus Jakarta Sans`, `Inter`, `JetBrains Mono` with system fallbacks), and `prefers-reduced-motion` support.
-- `script.js` — Progressive interactive enhancements: sticky scroll header, mobile navigation drawer, interactive 5-layer enterprise architecture inspector, filterable technology matrix, sector highlight switcher, case study detail modal, smooth scroll reveals, and client-side form validation with optional webhook endpoint / `mailto:` draft generation.
-- `site-config.js` — Centralized configuration for company name, email, optional phone, domain, and optional live form endpoint (e.g., Formspree or AWS API Gateway + SES).
-- `assets/` — Custom brand favicon and generated architectural visuals.
+- `index.html`: the whole page, including all copy. Everything is readable without JavaScript.
+- `styles.css`: light theme. Colors and fonts are variables at the top.
+- `script.js`: mobile menu, contact form, and the values from `site-config.js`.
+- `site-config.js`: email, phone, location, social links and form endpoint.
+- `404.html`: not-found page. It uses root-relative paths, so the site must be served from a domain root.
+- `assets/`: logo (`favicon.svg`, used in the header, footer and browser tab), office photo, and the link preview image.
 
-## Local Preview
+## Local preview
 
-Open `index.html` directly in a browser, or run a local server:
+From the repository root:
 
 ```bash
-cd /Users/safrrhmn/antigravity/inferencetechsolutions
 python3 -m http.server 8080
 ```
 
-Then visit `http://localhost:8080`.
+Then open `http://localhost:8080`.
 
 ## Customization
 
-1. Edit `site-config.js` to set your contact email, optional phone number, social URLs, and optional `formEndpoint`.
-2. Update `sitemap.xml` and `robots.txt` if deploying under a different domain.
-3. Replace or tune representative case studies in `index.html` as public client references become available.
+- Set `formEndpoint` in `site-config.js` to a URL that accepts a JSON POST (Formspree, API Gateway and so on). While it's empty, the form opens a filled-in draft in the visitor's email app.
+- The email address also appears in `index.html` for visitors without JavaScript. Change it in both places.
+- If the domain changes, update `CNAME`, `robots.txt`, `sitemap.xml`, and the canonical and `og:` tags in `index.html`.
 
 ## Deployment
 
