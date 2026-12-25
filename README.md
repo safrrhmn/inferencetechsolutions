@@ -9,7 +9,7 @@ Static website for **Inference Tech Solutions**, a software, cloud and reliabili
 - `script.js`: mobile menu, contact form, and the values from `site-config.js`.
 - `site-config.js`: email, phone, location, social links and form endpoint.
 - `404.html`: not-found page. It uses root-relative paths, so the site must be served from a domain root.
-- `assets/`: logo (`favicon.svg`, used in the header, footer and browser tab), office photo, and the link preview image.
+- `assets/`: `logo.svg` (header and footer), `favicon.svg` (browser tab, adapts to dark mode), office photo, and `social-preview.jpg`, the link preview image. The preview shows the logo, so remake it if the logo changes.
 
 ## Local preview
 

@@ -1,10 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="14" fill="#0B1523"/>
-  <path d="M16 44L32 14L48 44" stroke="#2563EB" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M23 35H41" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="32" cy="14" r="4" fill="#0D9488"/>
-  <circle cx="16" cy="44" r="4" fill="#F8FAFC"/>
-  <circle cx="48" cy="44" r="4" fill="#F8FAFC"/>
-  <circle cx="32" cy="48" r="3" fill="#2563EB"/>
-  <path d="M16 44L32 48L48 44" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .i { fill: #1d4ed8 }
+    .t { fill: #0f172a }
+    @media (prefers-color-scheme: dark) { .i { fill: #6ea0ff } .t { fill: #fff } }
+  </style>
+  <path class="i" d="M4 20 18 6v52H4z"/>
+  <path class="t" d="M24 6h36v14H49v24L35 58V20H24z"/>
 </svg>
